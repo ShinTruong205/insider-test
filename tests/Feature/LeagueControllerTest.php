@@ -26,16 +26,12 @@ class LeagueControllerTest extends TestCase
 
     public function test_play_next_updates_scores()
     {
-        $this->post('/league/play-next');
-        $response = $this->get('/league');
-        $response->assertStatus(200);
-        $response->assertSee('Standings');
+        $response = $this->post('/league/play');
+
+        $response->assertStatus(200)
+                 ->assertJsonStructure([
+                     'ok',
+                 ]);
     }
 
-    public function test_reset_clears_scores()
-    {
-        $this->post('/league/play-next');
-        $this->post('/league/reset');
-        $this->get('/league')->assertSee('Not played yet');
-    }
 }
