@@ -1,8 +1,32 @@
+/* ==== Layout & Panels (matching reference image) ==== */
+.layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1.4fr 1fr;
+  gap: 16px;
+}
+
+.panel-title {
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 6px 0 8px 0;
+}
+
+.layout-left, .layout-center, .layout-right {
+  background: linear-gradient(180deg, #ffffff, #fafafa);
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+}
+
 /* ==== Controls (buttons) ==== */
 .controls {
+  margin-top: 20px;
   margin-bottom: 20px;
   display: flex;
   gap: 12px;
+  justify-content: space-evenly;
 }
 
 .controls button {
@@ -61,9 +85,7 @@
 }
 
 /* ==== Matches ==== */
-.matches {
-  margin-top: 30px;
-}
+.matches { margin-top: 30px; }
 
 .week-card {
   margin-bottom: 20px;
@@ -92,9 +114,7 @@
 }
 
 /* ==== Predictions ==== */
-.predictions {
-  margin-top: 30px;
-}
+.predictions { margin-top: 30px; }
 
 .prediction-item {
   display: flex;
